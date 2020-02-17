@@ -1,0 +1,27 @@
+## Overview
+Colors are used to provide a wide variety of user experiences.  Color may be used to convey information such as priority or severity.  Color may be used to group or associate information between two or more elements.  Color also provides contrast to help a user's eyes find the information they are looking for.
+
+## Accessibility
+Color accessibility is most commonly tested by calculating the contrast ratio between two colors' luminance values.  To calculate the contrast ratio between two colors, you must first know or calculate each color's luminance.  See the WCAG definition for [Relative Luminance](https://www.w3.org/TR/WCAG21/#dfn-relative-luminance) for more information.
+
+```
+luminance = .2126 * R + .71152 * G + .0722 * B
+
+where R, G, & B are calculated as:
+
+C = R / 255; // Substitute G & B channels for respective values
+if (C <= .03928) {
+  return C / 12.92;
+} else {
+  return ((C + .055) / 1.055) ^ 2.5
+}
+```
+
+To calculate the contrast ratio between two colors, use the following calculation from the WCAG Definition for [Contrast Ratio](https://www.w3.org/TR/WCAG20/#contrast-ratiodef)
+
+```
+contrast-ratio = (light-luminance + .05) / (dark-luminance + .05)
+```
+
+## External Resources
+* [MDN Colors & Luminance](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Understanding_Colors_and_Luminance)
