@@ -23,5 +23,15 @@ To calculate the contrast ratio between two colors, use the following calculatio
 contrast-ratio = (light-luminance + .05) / (dark-luminance + .05)
 ```
 
+The WCAG requirements for [contrast ratios](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html) state:
+
+> The visual presentation of text and images of text has a contrast ratio of at least **4.5:1**, except for the following: (Level AA).
+
+Except for:
+
+* Large scale text (18pt or **14pt**) must maintain a ratio of 3:1
+* Incidental text (part of an inactive user interface)
+* Logotypes representing a brand
+
 ## External Resources
 * [MDN Colors & Luminance](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Understanding_Colors_and_Luminance)
