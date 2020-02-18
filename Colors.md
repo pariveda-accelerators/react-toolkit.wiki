@@ -29,7 +29,7 @@ The WCAG requirements for [contrast ratios](https://www.w3.org/TR/UNDERSTANDING-
 
 Except for:
 
-* Large scale text (18pt or **14pt**) must maintain a ratio of 3:1
+* Large scale text (18pt or **bold 14pt**) must maintain a ratio of 3:1
 * Incidental text (part of an inactive user interface)
 * Logotypes representing a brand
 
