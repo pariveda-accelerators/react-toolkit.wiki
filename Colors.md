@@ -1,6 +1,15 @@
 ## Overview
 Colors are used to provide a wide variety of user experiences.  Color may be used to convey information such as priority or severity.  Color may be used to group or associate information between two or more elements.  Color also provides contrast to help a user's eyes find the information they are looking for.
 
+## Motivation
+Color palettes define a brand's identity and have a major impact on accessibility.  Color is a foundation of web design and special care should be taken to minimize accessibility risks while providing enough flexibilities for a designer or brand to express itself.
+
+## Ideal Workflow
+* User adds `@pariveda-solutions/react-toolkit` to their project
+* Helper function `createPalette` accepts a primary color and generates WCAG-compliant color palette
+  * Additional research needed to determine viability of achieving A, AA, or AAA compliance using an automatic palette generator
+* Generated palette is imported into project root file and bundled with app
+
 ## Accessibility
 Color accessibility is most commonly tested by calculating the contrast ratio between two colors' luminance values.  To calculate the contrast ratio between two colors, you must first know or calculate each color's luminance.  See the WCAG definition for [Relative Luminance](https://www.w3.org/TR/WCAG21/#dfn-relative-luminance) for more information.
 
@@ -35,3 +44,4 @@ Except for:
 
 ## External Resources
 * [MDN Colors & Luminance](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Understanding_Colors_and_Luminance)
+* [Adobe Spectrum Colors](https://spectrum.adobe.com/page/color/)
