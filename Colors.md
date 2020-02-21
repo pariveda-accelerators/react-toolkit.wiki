@@ -22,7 +22,7 @@ C = R / 255; // Substitute G & B channels for respective values
 if (C <= .03928) {
   return C / 12.92;
 } else {
-  return ((C + .055) / 1.055) ^ 2.5
+  return ((C + .055) / 1.055) ^ 2.4
 }
 ```
 
