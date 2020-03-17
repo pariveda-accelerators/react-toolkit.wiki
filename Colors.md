@@ -42,6 +42,6 @@ Except for:
 * Incidental text (part of an inactive user interface)
 * Logotypes representing a brand
 
-## External Resources
+## Additional Resources
 * [MDN Colors & Luminance](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Understanding_Colors_and_Luminance)
 * [Adobe Spectrum Colors](https://spectrum.adobe.com/page/color/)
