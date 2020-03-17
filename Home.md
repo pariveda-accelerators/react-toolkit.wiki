@@ -1,6 +1,7 @@
 ## Welcome
 
 ## Links
-* [Accessibility](https://github.com/pariveda-accelerators/react-toolkit/wiki/Accessibility)
+* [Accessibility](Accessibility)
 * [Colors](Colors)
-* [Typography](https://github.com/pariveda-accelerators/react-toolkit/wiki/Typography)
+* [Typography](Typography)
+* [Spacing](Spacing)
