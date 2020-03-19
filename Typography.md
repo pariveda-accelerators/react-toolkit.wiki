@@ -35,3 +35,4 @@ Typography is hard.  Having an accessible-by-default solution to text content in
 ## Additional Resources
 * [5 Tips for Web Typography](https://betterwebtype.com/articles/2019/06/16/5-keys-to-accessible-web-typography/)
 * [Fluid Typography](https://css-tricks.com/snippets/css/fluid-typography/) - This is super cool!
+* [Google Fonts Getting Started article](https://design.google/library/choosing-web-fonts-beginners-guide/)
