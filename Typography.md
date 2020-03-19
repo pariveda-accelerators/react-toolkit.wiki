@@ -8,10 +8,12 @@ Typography (or text, fonts, etc) is used to display the most common type of cont
 Typography is hard.  Having an accessible-by-default solution to text content in a webapp is a critical factor in the overall viability of a component library.
 
 ## Ideal Experience
-* `todo`
+* Typography automatically applies correct color from theme to maintain contrast ratios
+* Size and Style are independent of semantic tag
+* Margin Collapse is supported to provide accessible spacing with both short and long-form text
 
 ## Accessibility
-* Best Practices ([WebAIM Guidance](https://webaim.org/techniques/fonts/))
+* **Best Practices** ([WebAIM Guidance](https://webaim.org/techniques/fonts/))
   * Use real text rather than text within graphics.
   * Select basic, simple, easily-readable fonts.
   * Use a limited number of fonts.
@@ -21,7 +23,7 @@ Typography is hard.  Having an accessible-by-default solution to text content in
   * Limit the use of font variations such as bold, italics, and ALL CAPITAL LETTERS.
   * Don't rely only on the appearance of the font (color, shape, font variation, placement, etc.) to convey meaning.
   * Avoid blinking or moving text.
-* Practical Requirements
+* **Practical Requirements**
   * Prefer System Fonts, fall back to Web Fonts ([e.g. Google Fonts](https://fonts.google.com/))
   * Prefer fonts designed specifically for [digital devices](https://fonts.google.com/)
   * Use semantic tags with intent, e.g. [<b> vs <strong>](https://fonts.google.com/)
