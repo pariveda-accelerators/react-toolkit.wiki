@@ -11,7 +11,7 @@ Typography is hard.  Having an accessible-by-default solution to text content in
 * Typography automatically applies correct color from theme to maintain contrast ratios
 * Size and Style are independent of semantic tag
 * Margin Collapse is supported to provide accessible spacing with both short and long-form text
-  * Requires `display: block` or `display: inline-block` on wrapping container.  Should probably be addressed when we get to #4
+  * Requires `display: block` or `display: inline-block` on wrapping container.  Should probably be addressed when we build out a [Spacing System](https://github.com/pariveda-accelerators/react-toolkit/issues/4)
 
 ## Accessibility
 * **Best Practices** ([WebAIM Guidance](https://webaim.org/techniques/fonts/))
