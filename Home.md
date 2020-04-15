@@ -4,4 +4,4 @@
 * [Accessibility](Accessibility)
 * [Colors](Colors)
 * [Typography](Typography)
-* [Spacing](Spacing)
+* [Spacing & Layout](Spacing & Layout)
