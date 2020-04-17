@@ -16,7 +16,7 @@ Developers should be able to rapidly prototype a component layout or design duri
 
 ## Ideal Experience
 * Developers has option of using the following `display` values:
-  * `none`, `block`, `inline`, `inline-block`, `flex`, `inline-flex`, `grid`, `inline-grid`
+  * `none`, `block`, `inline`, `inline-block`, `flex`, `inline-flex`, `grid`, `inline-grid`, & `list-item`
 * `box-sizing` includes border, meaning margin is the only external space for an element
   * Note - margin should rarely be used.  Often there are simpler, more reliable styles that can be applied
 * Padding is supported via t-shirt sizes: `small`, `medium`, `large`
