@@ -15,7 +15,7 @@ Space & Layout are fundamental building blocks for a UI.  Webapps might run on a
 Developers should be able to rapidly prototype a component layout or design during a live session with a designer with relative ease.  Shorter iteration times enable designers and developers to focus on more difficult problems, such as organizing data, designing AB testing strategies, or brainstorming new features.
 
 ## Ideal Experience
-* Developers has option of using the following `display` values:
+* Developer has option of using the following `display` values:
   * `none`, `block`, `inline`, `inline-block`, `flex`, `inline-flex`, `grid`, `inline-grid`, & `list-item`
 * `box-sizing` includes border, meaning margin is the only external space for an element
   * Note - margin should rarely be used.  Often there are simpler, more reliable styles that can be applied
